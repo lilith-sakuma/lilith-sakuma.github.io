@@ -1,0 +1,9 @@
+body {
+  font-family: sans-serif;
+  line-height: 1.7;
+  margin: 2rem;
+}
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+}
