@@ -178,3 +178,5 @@ table.profile a,.info a{text-decoration:underline;text-underline-offset:3px}
 .activity a{position:relative}
 .activity a::after{content:"開く →";display:block;margin-top:12px;color:var(--pink2);font-weight:800;font-size:.86rem}
 footer .foot-links a{text-decoration:underline;text-underline-offset:3px}
+.activity{grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.activity{grid-template-columns:repeat(2,1fr)}}
